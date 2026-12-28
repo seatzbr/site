@@ -15,6 +15,13 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.montanhadigital.com.br/grupo-de-ofertas-whatsapp.html" />
   </url>
   <url>
+    <loc>https://www.montanhadigital.com.br/privacidade.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.montanhadigital.com.br/privacidade.html" />
+  </url>
+  <url>
     <loc>https://www.montanhadigital.com.br/ofertas-de-hoje.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
@@ -55,12 +62,5 @@
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.montanhadigital.com.br/ofertas-amazon.html" />
-  </url>
-  <url>
-    <loc>https://www.montanhadigital.com.br/privacidade.html</loc>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.montanhadigital.com.br/privacidade.html" />
   </url>
 </urlset>
